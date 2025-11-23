@@ -1,0 +1,66 @@
+Model comparison results
+========================
+
+=== Dummy ===
+Accuracy:  0.8250
+Precision: 0.2750
+Recall:    0.3333
+F1-score:  0.3014
+
+  Hyperparameters info:
+    No hyperparameters (baseline model)
+
+=== LogisticRegression ===
+Accuracy:  0.8225
+Precision: 0.4682
+Recall:    0.4149
+F1-score:  0.4279
+
+  Hyperparameters info:
+    clf__C: 10.0
+    clf__penalty: l2
+    clf__solver: lbfgs
+
+=== RandomForest ===
+Accuracy:  0.8650
+Precision: 0.6905
+Recall:    0.5242
+F1-score:  0.5481
+
+  Hyperparameters info:
+    max_depth: None
+    max_features: 0.8
+    min_samples_leaf: 1
+    n_estimators: 200
+
+=== XGBoost ===
+Accuracy:  0.8600
+Precision: 0.5181
+Recall:    0.4920
+F1-score:  0.5015
+
+  Hyperparameters info:
+    base_model__learning_rate: 0.1
+    base_model__max_depth: 4
+    base_model__n_estimators: 300
+    base_model__subsample: 0.8
+
+
+Best model: RandomForest
+
+Classification report for best model:
+              precision    recall  f1-score   support
+
+        high       0.68      0.56      0.61        54
+         low       0.50      0.06      0.11        16
+      medium       0.89      0.95      0.92       330
+
+    accuracy                           0.86       400
+   macro avg       0.69      0.52      0.55       400
+weighted avg       0.85      0.86      0.85       400
+
+
+Confusion matrix (rows=true, cols=pred):
+30 0 24
+0 1 15
+14 1 315

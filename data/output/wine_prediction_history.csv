@@ -1,0 +1,2 @@
+timestamp,features,predicted_class,confidence
+2025-11-23T04:55:26,fixed acidity=10.0;volatile acidity=1.0;citric acid=0.5;residual sugar=5.0;chlorides=0.5;free sulfur dioxide=45.0;total sulfur dioxide=231.0;density=1.0;pH=3.0;sulphates=1.0;alcohol=9.0,medium,0.7250
